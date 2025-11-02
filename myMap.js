@@ -10,3 +10,8 @@ function myMap(arr, fn) {
   return newArr
 
 }
+
+// 导出以便测试
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { myMap }
+}

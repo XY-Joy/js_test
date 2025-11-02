@@ -30,3 +30,8 @@ function myFilter(arr, fn, thisArg) {
   //3. 返回新数组
   return newArr
 }
+
+// 导出以便测试
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = { myFilter }
+}
